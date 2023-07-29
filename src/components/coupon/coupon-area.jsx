@@ -34,6 +34,7 @@ const CouponArea = () => {
 
   if (!isLoading && !isError && offerCoupons?.length > 0) {
     const coupon_items = offerCoupons;
+    // const coupon_items = offerCoupons.slice(0, 2);
     content = coupon_items.map((coupon) => (
       <div key={coupon._id} className="col-xl-6">
         <CouponItem
