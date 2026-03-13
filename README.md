@@ -72,7 +72,7 @@ To get started with Shofy, follow these steps:
 1. Clone the repository:
 
    ```bash
-   https://github.com/Hamed-Hasan/shofy-Jewelry-ecommerce-client.git
+   https://github.com/zakary522/Jewelry-ecommerce.git
    ```
 
 2. Install dependencies:
@@ -124,7 +124,7 @@ To get started with Shofy, follow these steps:
 
 We hope you find Shofy to be a powerful and effective solution for your eCommerce needs. Should you encounter
 
- any issues or have any questions, please feel free to reach out to our support team at swe.hamedhasan@gmail.com. Happy selling!
+ any issues or have any questions, please feel free to reach out to our support team at zakaryovermyer818@outlook.com. Happy selling!
 
 
 
